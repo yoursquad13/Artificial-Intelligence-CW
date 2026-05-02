@@ -1,0 +1,9 @@
+*.csv
+*.zip
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+.matplotlib_cache/
+.env
+build_massive_kb.py
+!data/*.csv

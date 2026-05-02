@@ -1,0 +1,167 @@
+system,claim,true_label,predicted_label,confidence,reason
+ML Baseline,One of the reasons that Budweiser stayed in New Jersey is the money they got from RGGI to put solar on their roof to save on their energy costs.,FAKE,FAKE,0.527,Logistic Regression prediction using TF-IDF features.
+ML Baseline,"Under Mayor Tom Barrett, the number of Milwaukee police officers has not increased.",REAL,REAL,0.448,Logistic Regression prediction using TF-IDF features.
+ML Baseline,Says Gov. Scott Walker approved a gutting of two tax credits that help the poor and elderly.,FAKE,MISLEADING,0.419,Logistic Regression prediction using TF-IDF features.
+ML Baseline,Says Oregon state employees received a catch-up pay raise in 1981 -- just two years after they agreed not to take a raise in exchange for a retirement benefit.,FAKE,FAKE,0.449,Logistic Regression prediction using TF-IDF features.
+ML Baseline,"Says Hillary Clinton was asked repeatedly to provide security in Benghazi on several occasions, including direct cables.",MISLEADING,MISLEADING,0.57,Logistic Regression prediction using TF-IDF features.
+ML Baseline,"In Syria, we struck a deal where we got 100 percent of the chemical weapons out.",REAL,MISLEADING,0.423,Logistic Regression prediction using TF-IDF features.
+ML Baseline,"Says he turned down a Medicaid expansion under Obamacare, but because of actions he took, for the first time in Wisconsins history everyone living in poverty is covered under Medicaid.",REAL,MISLEADING,0.429,Logistic Regression prediction using TF-IDF features.
+ML Baseline,"Says U.S. Sen. Ron Johnson led the fight to let polluters release unlimited amounts of carbon pollution and took nearly $225,000 from polluters.",REAL,REAL,0.534,Logistic Regression prediction using TF-IDF features.
+ML Baseline,"Originally, Democrats promised that if you liked your health care plan, you could keep it. One year later we know that you need a waiver to keep your plan.",MISLEADING,MISLEADING,0.439,Logistic Regression prediction using TF-IDF features.
+ML Baseline,Says Mark Pryor voted to give Social Security benefits to illegal immigrants.,FAKE,FAKE,0.492,Logistic Regression prediction using TF-IDF features.
+ML Baseline,"""The Iraq Study Group reported that (Saddam Hussein) had designs on reviving his nuclear program.""",FAKE,MISLEADING,0.393,Logistic Regression prediction using TF-IDF features.
+ML Baseline,I can tell you that the enhanced interrogation techniques that have since been banned by this administration specifically waterboarding work.,FAKE,FAKE,0.526,Logistic Regression prediction using TF-IDF features.
+ML Baseline,"Says Congressman Jon Runyan does not want to cut taxes for the middle class, but only for millionaires.",MISLEADING,MISLEADING,0.62,Logistic Regression prediction using TF-IDF features.
+ML Baseline,Obamacare ... will kill jobs across America.,FAKE,FAKE,0.383,Logistic Regression prediction using TF-IDF features.
+ML Baseline,President Barack Obamas health care reform slashed $500 billion from Medicare.,MISLEADING,MISLEADING,0.666,Logistic Regression prediction using TF-IDF features.
+ML Baseline,More than half of women under 30 who give birth do so outside of marriage...,REAL,REAL,0.424,Logistic Regression prediction using TF-IDF features.
+ML Baseline,We borrow a million dollars every minute.,REAL,REAL,0.52,Logistic Regression prediction using TF-IDF features.
+ML Baseline,"In many instances, (peoples) health care costs are more than their mortgage costs or their rent, which, by the way, is a first in American history.",MISLEADING,MISLEADING,0.469,Logistic Regression prediction using TF-IDF features.
+ML Baseline,The United States is the only developed country in the world that has not cut its corporate tax rate.,MISLEADING,REAL,0.473,Logistic Regression prediction using TF-IDF features.
+ML Baseline,"""Obama's Ten Point Plan to 'Change' the Second AmendmentBan use of firearms for home defense.""",FAKE,FAKE,0.491,Logistic Regression prediction using TF-IDF features.
+No-RAG Baseline,One of the reasons that Budweiser stayed in New Jersey is the money they got from RGGI to put solar on their roof to save on their energy costs.,FAKE,UNSURE,0.6,Lack of external evidence and unclear connection between RGGI funding and Budweiser's decision to stay in New Jersey.
+No-RAG Baseline,"Under Mayor Tom Barrett, the number of Milwaukee police officers has not increased.",REAL,UNSURE,0.5,Lack of evidence provided to support the claim
+No-RAG Baseline,Says Gov. Scott Walker approved a gutting of two tax credits that help the poor and elderly.,FAKE,UNSURE,0.6,Lack of external evidence and potential bias in the claim
+No-RAG Baseline,Says Oregon state employees received a catch-up pay raise in 1981 -- just two years after they agreed not to take a raise in exchange for a retirement benefit.,FAKE,UNSURE,0.5,Lack of external evidence and specific details
+No-RAG Baseline,"Says Hillary Clinton was asked repeatedly to provide security in Benghazi on several occasions, including direct cables.",MISLEADING,UNSURE,0.6,Lack of external evidence and potential bias in the claim
+No-RAG Baseline,"In Syria, we struck a deal where we got 100 percent of the chemical weapons out.",REAL,UNSURE,0.6,Lack of external evidence and potential for biased information
+No-RAG Baseline,"Says he turned down a Medicaid expansion under Obamacare, but because of actions he took, for the first time in Wisconsins history everyone living in poverty is covered under Medicaid.",REAL,UNSURE,0.6,Inconsistent claim with potential factual inaccuracy
+No-RAG Baseline,"Says U.S. Sen. Ron Johnson led the fight to let polluters release unlimited amounts of carbon pollution and took nearly $225,000 from polluters.",REAL,UNSURE,0.6,Lack of external evidence and potential bias in the claim
+No-RAG Baseline,"Originally, Democrats promised that if you liked your health care plan, you could keep it. One year later we know that you need a waiver to keep your plan.",MISLEADING,UNSURE,0.6,"The claim is partially based on a real statement made by Democrats, but it is presented in a misleading way. The original statement was 'if you like your health care plan, you can keep it' which was true for plans that were grandfathered in. However, the claim here implies that no waivers were needed, which is not accurate."
+No-RAG Baseline,Says Mark Pryor voted to give Social Security benefits to illegal immigrants.,FAKE,UNSURE,0.5,Lack of evidence provided
+No-RAG Baseline,"""The Iraq Study Group reported that (Saddam Hussein) had designs on reviving his nuclear program.""",FAKE,UNSURE,0.5,Lack of external evidence and potential bias in the source
+No-RAG Baseline,I can tell you that the enhanced interrogation techniques that have since been banned by this administration specifically waterboarding work.,FAKE,UNSURE,0.6,Lack of external evidence and potential bias in the statement
+No-RAG Baseline,"Says Congressman Jon Runyan does not want to cut taxes for the middle class, but only for millionaires.",MISLEADING,UNSURE,0.5,Lack of external evidence and potential bias in the claim
+No-RAG Baseline,Obamacare ... will kill jobs across America.,FAKE,UNSURE,0.6,Lack of evidence and potential bias in claim
+No-RAG Baseline,President Barack Obamas health care reform slashed $500 billion from Medicare.,MISLEADING,UNSURE,0.6,"Claim contradicts known information about the Affordable Care Act (ACA), but lacks concrete evidence to confirm or deny."
+No-RAG Baseline,More than half of women under 30 who give birth do so outside of marriage...,REAL,UNSURE,0.5,Lack of external evidence
+No-RAG Baseline,We borrow a million dollars every minute.,REAL,UNSURE,0.4,Lack of credible evidence and implausible claim
+No-RAG Baseline,"In many instances, (peoples) health care costs are more than their mortgage costs or their rent, which, by the way, is a first in American history.",MISLEADING,UNSURE,0.6,Lack of external evidence and specific data to support the claim
+No-RAG Baseline,The United States is the only developed country in the world that has not cut its corporate tax rate.,MISLEADING,UNSURE,0.5,Lack of external evidence and no clear source provided
+No-RAG Baseline,"""Obama's Ten Point Plan to 'Change' the Second AmendmentBan use of firearms for home defense.""",FAKE,UNSURE,0.7,Lack of external evidence and potential bias in the claim
+Single-Agent RAG,One of the reasons that Budweiser stayed in New Jersey is the money they got from RGGI to put solar on their roof to save on their energy costs.,FAKE,UNSURE,0.7,"The claim about Budweiser receiving money from RGGI to put solar on their roof is not directly supported by the provided evidence. The evidence suggests that solar policies can lead to higher power bills for non-solar users, and that solar energy policies may not be economically viable. There is no clear indication that RGGI funds were used for this purpose."
+Single-Agent RAG,"Under Mayor Tom Barrett, the number of Milwaukee police officers has not increased.",REAL,UNSURE,0.8,"The evidence provided does not directly address the claim about the number of Milwaukee police officers under Mayor Tom Barrett. However, statement E2 suggests that Barrett is open to ideas that could potentially lead to a decrease in the tax base of Milwaukee, which might imply a willingness to make changes to the police force. Statements E3 and E4 show Barrett's efforts in job creation and redevelopment, but do not provide information about the police force. Statement E1 is unrelated to the claim."
+Single-Agent RAG,Says Gov. Scott Walker approved a gutting of two tax credits that help the poor and elderly.,FAKE,REAL,0.8,"The evidence suggests that Gov. Scott Walker has made decisions that affect tax credits for the poor and elderly, but the specific claim of 'gutting' these credits is not directly supported. However, the context of the LIAR statements suggests that Walker's policies have been criticized for affecting vulnerable populations."
+Single-Agent RAG,Says Oregon state employees received a catch-up pay raise in 1981 -- just two years after they agreed not to take a raise in exchange for a retirement benefit.,FAKE,UNSURE,0.8,"The claim is not supported by the provided evidence, which includes statements from various individuals with differing opinions and facts. There is no concrete evidence to confirm that Oregon state employees received a catch-up pay raise in 1981."
+Single-Agent RAG,"Says Hillary Clinton was asked repeatedly to provide security in Benghazi on several occasions, including direct cables.",MISLEADING,UNSURE,0.8,"The evidence provided does not directly support the claim about Hillary Clinton being asked repeatedly to provide security in Benghazi. The evidence includes statements about unrelated topics such as foreclosures, Social Security taxes, privatization of Social Security, and healthcare for children. This suggests that the claim is likely satirical or false."
+Single-Agent RAG,"In Syria, we struck a deal where we got 100 percent of the chemical weapons out.",REAL,UNSURE,0.8,"The claim is likely satiric because it contradicts the evidence provided. The evidence suggests that the removal of chemical weapons from Syria was a complex process and not a straightforward deal. Statement E1 implies that Hillary Clinton laid the groundwork for the removal, but it does not suggest that 100% of the chemical weapons were removed. Statement E2 mentions Marco Rubio's vote against authorizing President Obama to strike Syria, which implies that the removal of chemical weapons was not a simple process. Statement E3 and E4 provide additional context that suggests the removal of chemical weapons was a challenging task."
+Single-Agent RAG,"Says he turned down a Medicaid expansion under Obamacare, but because of actions he took, for the first time in Wisconsins history everyone living in poverty is covered under Medicaid.",REAL,REAL,0.8,"The evidence suggests that Medicaid expansion has led to increased coverage for low-income individuals, which aligns with the claim."
+Single-Agent RAG,"Says U.S. Sen. Ron Johnson led the fight to let polluters release unlimited amounts of carbon pollution and took nearly $225,000 from polluters.",REAL,UNSURE,0.7,"The claim is partially supported by evidence, but the evidence does not fully confirm the claim. The claim states that U.S. Sen. Ron Johnson led the fight to let polluters release unlimited amounts of carbon pollution, but the evidence only shows that he voted to let oil and gas companies emit unlimited carbon pollution."
+Single-Agent RAG,"Originally, Democrats promised that if you liked your health care plan, you could keep it. One year later we know that you need a waiver to keep your plan.",MISLEADING,UNSURE,0.8,"The evidence suggests that the original statement made by Democrats, including Barack Obama, was that people could keep their health care plans if they liked them. While it is true that many people were unable to keep their plans due to changes in the Affordable Care Act, the original statement was not entirely false."
+Single-Agent RAG,Says Mark Pryor voted to give Social Security benefits to illegal immigrants.,FAKE,UNSURE,0.6,Lack of evidence supporting the claim that Mark Pryor voted to give Social Security benefits to illegal immigrants. The provided evidence does not mention Mark Pryor or any vote related to Social Security benefits for illegal immigrants.
+Single-Agent RAG,"""The Iraq Study Group reported that (Saddam Hussein) had designs on reviving his nuclear program.""",FAKE,UNSURE,0.7,"The claim is partially supported by evidence, but the context and speaker's credibility are questionable."
+Single-Agent RAG,I can tell you that the enhanced interrogation techniques that have since been banned by this administration specifically waterboarding work.,FAKE,UNSURE,0.6,"The claim is supported by evidence from a credible source (Sheldon Whitehouse), but contradicts the administration's stance on waterboarding. The other evidence provided is from questionable sources (Dick Cheney, Rick Scott, and Donald Trump) and may not be reliable."
+Single-Agent RAG,"Says Congressman Jon Runyan does not want to cut taxes for the middle class, but only for millionaires.",MISLEADING,UNSURE,0.8,The evidence suggests that Congressman Jon Runyan's stance on cutting taxes for the middle class is consistent with the general trend of politicians opposing tax increases for the middle class.
+Single-Agent RAG,Obamacare ... will kill jobs across America.,FAKE,UNSURE,0.5,"{
+  ""verdict"": ""SUPPORTS"",
+  ""confidence"": 0.75,
+  ""reason"": ""The claim that Obamacare will kill jobs across America is supported by evidence from a Republican politician (Ken Cuccinelli) stating that most new jobs since Obamacare became law have been part-time jobs."",
+  ""evidence_used"": [E2]
+}"
+Single-Agent RAG,President Barack Obamas health care reform slashed $500 billion from Medicare.,MISLEADING,UNSURE,0.8,"The claim that President Barack Obama's health care reform slashed $500 billion from Medicare is a false statement. The actual amount cut from Medicare was $716 billion, not $500 billion. This is evident from the provided evidence, which includes PolitiFact training data that labels the statement as false."
+Single-Agent RAG,More than half of women under 30 who give birth do so outside of marriage...,REAL,UNSURE,0.6,"Lack of direct evidence supporting the claim, but some related information found in the evidence set."
+Single-Agent RAG,We borrow a million dollars every minute.,REAL,UNSURE,0.5,"```json
+{
+  ""verdict"": ""SUSPICIOUS"",
+  ""confidence"": 0.6,
+  ""reason"": ""The claim is partially supported by evidence, but the exact figure of a million dollars borrowed every minute is not explicitly stated in the provided evidence."",
+  ""evidence_used"": [
+    {
+      ""id"": ""E1"",
+      ""statement"": ""In Africa, a child dies every minute because of (malaria).."",
+      ""subject"": ""foreign-policy,public-health"",
+      ""speaker"": ""tim-ziemer"",
+      ""context"": ""an article posted on Medium""
+    },
+    {
+      ""id"": ""E2"",
+      ""statement"": ""Every time we put a ballot issue on, it costs a million dollars.."",
+      ""subject"": ""elections"",
+      ""speaker"": ""jon-husted"",
+      ""context"": ""a public forum""
+    },
+    {
+      ""id"": ""E3"",
+      ""statement"": ""We borrow $4 billion every single day, much of it from China.."",
+      ""subject"": ""china,debt,economy,federal-budget,foreign-policy,message-machine-2012"",
+      ""speaker"": ""clint-eastwood"",
+      ""context"": ""in a TV ad""
+    },
+    {
+      ""id"": ""E4"",
+      ""statement"": """"He has asked for $932-million of earmark pork-barrel spending, nearly a million dollars for every day that hes been in the United States Senate.""."",
+      ""subject"": ""federal-budget"",
+      ""speaker"": ""john-mccain"",
+      ""context"": ""in debate in Oxford, Miss.""
+    }
+  ]
+}
+```"
+Single-Agent RAG,"In many instances, (peoples) health care costs are more than their mortgage costs or their rent, which, by the way, is a first in American history.",MISLEADING,UNSURE,0.5,"```json
+{
+  ""verdict"": ""SUSPICIOUS"",
+  ""confidence"": 0.7,
+  ""reason"": ""Lack of evidence supporting the claim that healthcare costs are more than mortgage costs or rent in American history."",
+  ""evidence_used"": [
+    {
+      ""id"": ""E1"",
+      ""statement"": ""53 percent of Americans cut back on their health care in the last year because of costs."",
+      ""subject"": ""health-care"",
+      ""speaker"": ""bill-pascrell"",
+      ""context"": ""a speech on the House floor""
+    },
+    {
+      ""id"": ""E2"",
+      ""statement"": ""The Clintons now charge the Secret Service $10,000 monthly rent for the use of (a) Secret Service residence and that rent is just about equal to their mortgage payment."",
+      ""subject"": ""candidates-biography"",
+      ""speaker"": ""chain-email"",
+      ""context"": ""an e-mail message circulated by many people""
+    },
+    {
+      ""id"": ""E3"",
+      ""statement"": ""Says by reducing chronic health care costs in the State of Georgia, we can reduce the $32.8 billion lost each year due to lack of productivity and economic costs."",
+      ""subject"": ""economy,health-care"",
+      ""speaker"": ""hank-johnson"",
+      ""context"": ""a letter""
+    },
+    {
+      ""id"": ""E4"",
+      ""statement"": ""For every single illegal immigrant family in this country, it costs $20,000 it costs us $20,000; $20,000 in infrastructural costs. They pay about $10,000 in taxes."",
+      ""subject"
+Single-Agent RAG,The United States is the only developed country in the world that has not cut its corporate tax rate.,MISLEADING,UNSURE,0.8,Multiple sources confirm that the United States has the highest corporate tax rate in the world.
+Single-Agent RAG,"""Obama's Ten Point Plan to 'Change' the Second AmendmentBan use of firearms for home defense.""",FAKE,UNSURE,0.8,"The claim is a satirical statement as it is a quote from a political figure (Hillary Clinton) criticizing Donald Trump's strategy, which is not related to Obama's Ten Point Plan to 'Change' the Second Amendment."
+Multi-Agent Debate,One of the reasons that Budweiser stayed in New Jersey is the money they got from RGGI to put solar on their roof to save on their energy costs.,FAKE,MISLEADING,0.7,"The claim is partially true, but the provided evidence suggests that the reasons for Budweiser staying in New Jersey are more complex and may not be solely due to RGGI funding for solar panels. The evidence shows that rooftop solar plans can increase power bills for non-solar households and that New Jersey's economy has struggled under Governor Chris Christie's leadership."
+Multi-Agent Debate,"Under Mayor Tom Barrett, the number of Milwaukee police officers has not increased.",REAL,MISLEADING,0.7,"The claim is misleading because there is no direct evidence to support or refute it, and Mayor Barrett's statements do not provide clear information about the number of police officers in Milwaukee. However, the context of Mayor Barrett's statements suggests that he may be aware of the issue and is considering potential solutions."
+Multi-Agent Debate,Says Gov. Scott Walker approved a gutting of two tax credits that help the poor and elderly.,FAKE,MISLEADING,0.7,"The claim is partially supported by the evidence, but the language used is misleading. While Gov. Walker's budget proposals have included changes to tax credits, there is no direct evidence to confirm that he 'gutted' tax credits for the poor and elderly."
+Multi-Agent Debate,Says Oregon state employees received a catch-up pay raise in 1981 -- just two years after they agreed not to take a raise in exchange for a retirement benefit.,FAKE,FAKE,0.8,"Lack of direct evidence supporting the claim, and the context of the provided statements suggests that the retirement system was a broader issue in Oregon state finances."
+Multi-Agent Debate,"Says Hillary Clinton was asked repeatedly to provide security in Benghazi on several occasions, including direct cables.",MISLEADING,MISLEADING,0.7,"The provided evidence does not directly support the claim, and it is unclear what specific cables or requests are being referred to. The LIAR dataset seems to be focused on fact-checking statements made by politicians, but it does not provide information about Hillary Clinton's actions regarding Benghazi security."
+Multi-Agent Debate,"In Syria, we struck a deal where we got 100 percent of the chemical weapons out.",REAL,UNSURE,0.5,"{
+  ""verdict"": ""FAKE"",
+  ""confidence"": 0.8,
+  ""reason"": ""The provided evidence suggests that the removal of chemical weapons from Syria was a complex process with no guarantee of 100 percent success, and the claim that we got 100 percent of the chemical weapons out is not explicitly supported by the evidence."",
+  ""evidence_used"": [E1, E2, E3, E4]
+}"
+Multi-Agent Debate,"Says he turned down a Medicaid expansion under Obamacare, but because of actions he took, for the first time in Wisconsins history everyone living in poverty is covered under Medicaid.",REAL,MISLEADING,0.8,"The claim is misleading because it implies that the individual's actions led to a historic milestone of covering everyone living in poverty under Medicaid, which is unsubstantiated by the provided evidence. While Medicaid expansion has been successful in reducing uncompensated care and increasing access to healthcare, the claim's assertion about Wisconsin's history is not supported."
+Multi-Agent Debate,"Says U.S. Sen. Ron Johnson led the fight to let polluters release unlimited amounts of carbon pollution and took nearly $225,000 from polluters.",REAL,MISLEADING,0.7,"The claim is partially supported by evidence, but it is misleading due to the lack of direct evidence for the claim that Sen. Johnson led the fight to let polluters release unlimited amounts of carbon pollution. However, the evidence suggests that Sen. Johnson received significant funding from polluters, which may indicate a potential conflict of interest in his environmental policies."
+Multi-Agent Debate,"Originally, Democrats promised that if you liked your health care plan, you could keep it. One year later we know that you need a waiver to keep your plan.",MISLEADING,MISLEADING,0.8,"The claim is misleading because it cherry-picks a portion of President Obama's original promise, ignoring the context and subsequent clarifications that certain plans may not be grandfathered in under the new healthcare law."
+Multi-Agent Debate,Says Mark Pryor voted to give Social Security benefits to illegal immigrants.,FAKE,FAKE,0.8,Lack of direct evidence supporting the claim and contradictory evidence suggesting Mark Pryor's stance on Social Security overhaul.
+Multi-Agent Debate,"""The Iraq Study Group reported that (Saddam Hussein) had designs on reviving his nuclear program.""",FAKE,MISLEADING,0.7,"The claim is based on incomplete information and may be misleading due to the lack of direct evidence from the Iraq Study Group's report. While statements from credible sources suggest Saddam Hussein had ambitions related to weapons of mass destruction, the claim specifically about the Iraq Study Group's report on his nuclear program designs is unsubstantiated."
+Multi-Agent Debate,I can tell you that the enhanced interrogation techniques that have since been banned by this administration specifically waterboarding work.,FAKE,MISLEADING,0.8,"The provided evidence suggests that waterboarding has been used and considered torture, but its effectiveness is still a topic of debate. The claim may be misleading as it implies that waterboarding is effective without providing sufficient evidence."
+Multi-Agent Debate,"Says Congressman Jon Runyan does not want to cut taxes for the middle class, but only for millionaires.",MISLEADING,UNSURE,0.5,"{
+  ""verdict"": ""FAKE"",
+  ""confidence"": 0.8,
+  ""reason"": ""The provided evidence does not mention Congressman Jon Runyan or his stance on tax cuts, making the claim unsubstantiated."",
+  ""evidence_used"": [E1, E2, E3, E4]
+}"
+Multi-Agent Debate,Obamacare ... will kill jobs across America.,FAKE,FAKE,0.7,"The evidence suggests that job creation and loss are complex issues influenced by various factors, and the claim that Obamacare will kill jobs across America is not supported by the provided statements."
+Multi-Agent Debate,President Barack Obamas health care reform slashed $500 billion from Medicare.,MISLEADING,UNSURE,0.5,"{
+  ""verdict"": ""FAKE"",
+  ""confidence"": 0.8,
+  ""reason"": ""The claim that President Barack Obama's health care reform slashed $500 billion from Medicare is supported by evidence from PolitiFact, where similar claims made by Mitt Romney and the Ohio Republican Party were rated as 'Pants on Fire' for being completely false. Additionally, the Affordable Care Act (ACA) did not directly cut Medicare spending, but rather reduced future growth of Medicare spending."",
+  ""evidence_used"": [E1, E2, E3, E4]
+}"
+Multi-Agent Debate,More than half of women under 30 who give birth do so outside of marriage...,REAL,MISLEADING,0.7,"The provided evidence does not directly support or refute the claim, but it suggests that the claim may be based on a lack of concrete data or a misunderstanding of the context."
+Multi-Agent Debate,We borrow a million dollars every minute.,REAL,MISLEADING,0.7,"The provided evidence suggests that the government borrows substantial amounts of money, but the exact frequency of borrowing a million dollars every minute is not explicitly stated. The statements from Jon Husted and John McCain imply significant daily borrowing, but this does not necessarily translate to minute-by-minute borrowing."
+Multi-Agent Debate,"In many instances, (peoples) health care costs are more than their mortgage costs or their rent, which, by the way, is a first in American history.",MISLEADING,MISLEADING,0.7,"The claim is based on incomplete and indirect evidence, and the comparison between healthcare costs and mortgage or rent costs is not supported by the provided evidence."
+Multi-Agent Debate,The United States is the only developed country in the world that has not cut its corporate tax rate.,MISLEADING,REAL,0.8,"The evidence provided by multiple speakers, including politicians and news anchors, suggests that the United States has the highest corporate tax rate in the world, which contradicts the claim that it has not cut its corporate tax rate."
+Multi-Agent Debate,"""Obama's Ten Point Plan to 'Change' the Second AmendmentBan use of firearms for home defense.""",FAKE,MISLEADING,0.7,"The claim is partially true, but it is misleading because it implies that Obama's Ten Point Plan banned the use of firearms for home defense, which is not supported by the evidence."

@@ -1,0 +1,5 @@
+system,accuracy,precision,recall,f1
+ML Baseline,0.75,0.7852,0.75,0.7504
+No-RAG Baseline,0.0,0.0,0.0,0.0
+Single-Agent RAG,0.05,0.125,0.0417,0.0625
+Multi-Agent Debate,0.3,0.3077,0.2188,0.2153

@@ -1,0 +1,181 @@
+title,source,text,label,original_label,subject,speaker
+Rain falls upward,General Knowledge Base,Raindrops are pulled upward by atmospheric pressure.,FAKE,fake,general,misinformation-check
+Shaving makes hair thicker,General Knowledge Base,Shaving hair causes it to grow back thicker and darker.,FAKE,fake,health,misinformation-check
+Helium makes voice high,General Knowledge Base,"Helium is less dense than air, causing sound waves to travel faster and raise pitch.",REAL,real,science,general-knowledge
+Antibiotics kill bacteria,General Knowledge Base,Antibiotics target bacterial cell walls or protein synthesis to destroy bacteria.,REAL,real,health,general-knowledge
+Magnetic north moves,General Knowledge Base,Earth's magnetic north pole shifts over time due to changes in the outer core.,REAL,real,science,general-knowledge
+Vaccines help immunity,General Knowledge Base,Vaccines stimulate the immune system to recognize and fight pathogens.,REAL,real,health,general-knowledge
+Organic food is always healthier,General Knowledge Base,Organic food is always more nutritious than conventional food.,MISLEADING,misleading,health,fact-check-partial
+Phone mic listens constantly,General Knowledge Base,Smartphones constantly listen to conversations through the microphone for ads.,FAKE,fake,technology,misinformation-check
+Detox diets remove toxins,General Knowledge Base,Detox diets remove toxins from the body.,MISLEADING,misleading,health,fact-check-partial
+Metals expand when heated,General Knowledge Base,Thermal expansion causes metal atoms to vibrate more and occupy more space.,REAL,real,science,general-knowledge
+Australia is a continent,General Knowledge Base,Australia is both a country and the smallest continent.,REAL,real,geography,general-knowledge
+The Great Wall is visible from space,General Knowledge Base,The Great Wall of China is easily visible from the Moon with naked eye.,FAKE,fake,science,misinformation-check
+Bananas are yellow when ripe,General Knowledge Base,Ripe bananas have yellow skin due to chlorophyll breakdown.,REAL,real,general,general-knowledge
+Earth orbits the Sun,General Knowledge Base,Earth completes one orbit around the Sun approximately every 365.25 days.,REAL,real,science,general-knowledge
+5G causes COVID-19,General Knowledge Base,5G mobile networks transmit the virus that causes COVID-19.,FAKE,fake,technology,misinformation-check
+Sun is a star,General Knowledge Base,The Sun is a G-type main-sequence star at the center of our solar system.,REAL,real,space,general-knowledge
+Airplane mode charges phone faster,General Knowledge Base,Enabling airplane mode makes phones charge twice as fast.,FAKE,fake,technology,misinformation-check
+Magnets attract iron,General Knowledge Base,Magnets create magnetic fields that attract ferromagnetic materials like iron.,REAL,real,general,general-knowledge
+Humans have three eyes,General Knowledge Base,Humans are born with three eyes.,FAKE,fake,general,misinformation-check
+Amazon is largest rainforest,General Knowledge Base,The Amazon Rainforest spans 9 countries and is the world's largest tropical rainforest.,REAL,real,geography,general-knowledge
+Telephone invented by Bell,General Knowledge Base,Alexander Graham Bell was awarded the first US patent for the telephone in 1876.,REAL,real,history,general-knowledge
+Grass is blue,General Knowledge Base,Grass naturally reflects blue light and appears blue.,FAKE,fake,general,misinformation-check
+Lightning never strikes the same place,General Knowledge Base,Lightning never strikes the same location twice.,FAKE,fake,science,misinformation-check
+French Revolution 1789,General Knowledge Base,The French Revolution began in 1789 with the storming of the Bastille.,REAL,real,history,general-knowledge
+Macs cannot get viruses,General Knowledge Base,Apple Mac computers are immune to all viruses and malware.,FAKE,fake,technology,misinformation-check
+Fire produces heat,General Knowledge Base,"Combustion releases thermal energy, making fire hot.",REAL,real,general,general-knowledge
+Diamonds are soft,General Knowledge Base,Diamonds can be easily scratched with a fingernail.,FAKE,fake,general,misinformation-check
+China has Great Wall,General Knowledge Base,"The Great Wall of China spans over 21,000 km across northern China.",REAL,real,geography,general-knowledge
+Asteroid belt is dense,General Knowledge Base,The asteroid belt is a dense field of rocks spacecraft must carefully navigate.,FAKE,fake,space,misinformation-check
+Fish live in water,General Knowledge Base,Fish are aquatic animals that extract oxygen from water using gills.,REAL,real,general,general-knowledge
+Atoms are mostly empty space,General Knowledge Base,An atom's nucleus is tiny compared to the electron cloud surrounding it.,REAL,real,science,general-knowledge
+Cracking knuckles causes arthritis,General Knowledge Base,Cracking knuckles leads directly to arthritis.,FAKE,fake,health,misinformation-check
+Humans need food to live,General Knowledge Base,Food provides energy and nutrients required for metabolic processes.,REAL,real,general,general-knowledge
+Einstein failed math,General Knowledge Base,Albert Einstein failed mathematics in school.,FAKE,fake,history,misinformation-check
+Vitamin C helps immune system,General Knowledge Base,Vitamin C supports immune cell function and antioxidant protection.,REAL,real,health,general-knowledge
+Moon landing was faked,General Knowledge Base,The 1969 Moon landing was filmed in a Hollywood studio.,FAKE,fake,history,misinformation-check
+Russia is largest country,General Knowledge Base,Russia spans 11 time zones and is the largest country by land area.,REAL,real,geography,general-knowledge
+Australia is in Europe,General Knowledge Base,Australia is a country located in Europe.,FAKE,fake,geography,misinformation-check
+Rain comes from clouds,General Knowledge Base,Rain forms when water droplets in clouds coalesce and become heavy enough to fall.,REAL,real,general,general-knowledge
+Water boils at 100°C,General Knowledge Base,Water boils at 100 degrees Celsius (212°F) at standard atmospheric pressure at sea level.,REAL,real,science,general-knowledge
+Electric cars use batteries,General Knowledge Base,Battery electric vehicles store energy in rechargeable lithium-ion battery packs.,REAL,real,technology,general-knowledge
+Friction generates heat,General Knowledge Base,Friction between surfaces converts kinetic energy into thermal energy.,REAL,real,science,general-knowledge
+Sun orbits Earth,General Knowledge Base,The Sun revolves around Earth every 24 hours.,FAKE,fake,space,misinformation-check
+Private browsing is anonymous,General Knowledge Base,Private browsing mode keeps your online activity completely hidden.,MISLEADING,misleading,technology,fact-check-partial
+Napoleon was very tall,General Knowledge Base,Napoleon Bonaparte was over 6 feet tall.,FAKE,fake,history,misinformation-check
+Pacific is largest ocean,General Knowledge Base,"The Pacific Ocean covers about 63 million square miles, larger than all land combined.",REAL,real,geography,general-knowledge
+Stars twinkle because they move,General Knowledge Base,Stars twinkle because they physically move back and forth rapidly.,FAKE,fake,space,misinformation-check
+Tokyo is in China,General Knowledge Base,Tokyo is the capital city of China.,FAKE,fake,geography,misinformation-check
+Handwashing prevents disease,General Knowledge Base,Washing hands removes germs that cause infections and disease spread.,REAL,real,health,general-knowledge
+Venus is hottest planet,General Knowledge Base,Venus has surface temperatures around 465°C due to thick CO2 atmosphere.,REAL,real,space,general-knowledge
+Viruses cause flu,General Knowledge Base,"Influenza is caused by influenza viruses, not bacteria.",REAL,real,health,general-knowledge
+Antarctica is coldest,General Knowledge Base,Antarctica holds the record for lowest temperature at -89.2°C.,REAL,real,geography,general-knowledge
+Incognito mode hides identity,General Knowledge Base,Browser incognito mode makes you completely anonymous online.,FAKE,fake,technology,misinformation-check
+Africa has most countries,General Knowledge Base,"Africa has 54 recognized sovereign nations, more than any other continent.",REAL,real,geography,general-knowledge
+Vikings wore horned helmets,General Knowledge Base,Viking warriors commonly wore helmets with horns in battle.,FAKE,fake,history,misinformation-check
+Earth has one moon,General Knowledge Base,Earth has one natural satellite called the Moon.,REAL,real,general,general-knowledge
+Days have 24 hours,General Knowledge Base,Earth rotates once on its axis approximately every 24 hours.,REAL,real,general,general-knowledge
+Gravity pulls objects down,General Knowledge Base,"Gravity is a force of attraction between masses, pulling objects toward Earth's center.",REAL,real,science,general-knowledge
+The Moon has its own light,General Knowledge Base,The Moon produces its own light like the Sun.,FAKE,fake,space,misinformation-check
+Oxygen supports combustion,General Knowledge Base,Oxygen is required for combustion; fire cannot burn without it.,REAL,real,science,general-knowledge
+Charging overnight damages battery,General Knowledge Base,Leaving a phone charging overnight destroys the battery.,FAKE,fake,technology,misinformation-check
+Glass is a liquid,General Knowledge Base,Glass is actually a slow-moving liquid that flows over centuries.,FAKE,fake,science,misinformation-check
+Russia is in Africa,General Knowledge Base,Russia is located on the African continent.,FAKE,fake,geography,misinformation-check
+Printing press by Gutenberg,General Knowledge Base,Johannes Gutenberg invented the movable-type printing press around 1440.,REAL,real,history,general-knowledge
+GPS uses satellites,General Knowledge Base,Global Positioning System uses a network of satellites to determine location.,REAL,real,technology,general-knowledge
+Humans have two eyes,General Knowledge Base,Humans typically have two eyes for binocular vision and depth perception.,REAL,real,general,general-knowledge
+Carrots give night vision,General Knowledge Base,Eating carrots gives humans the ability to see in complete darkness.,FAKE,fake,health,misinformation-check
+Bananas grow on trees,General Knowledge Base,Bananas grow on trees.,MISLEADING,misleading,general,fact-check-partial
+Light-year is distance,General Knowledge Base,A light-year is the distance light travels in one year (~9.46 trillion km).,REAL,real,space,general-knowledge
+Mars is red planet,General Knowledge Base,Mars appears red due to iron oxide (rust) on its surface.,REAL,real,space,general-knowledge
+Dropping a penny kills,General Knowledge Base,Dropping a penny from the Empire State Building can kill someone on impact.,FAKE,fake,science,misinformation-check
+Acid turns litmus red,General Knowledge Base,Acidic solutions change blue litmus paper to red.,REAL,real,science,general-knowledge
+Bitcoin is digital currency,General Knowledge Base,Bitcoin is a decentralized digital currency using blockchain technology.,REAL,real,technology,general-knowledge
+Salt makes food salty,General Knowledge Base,Sodium chloride (NaCl) activates salt taste receptors.,REAL,real,general,general-knowledge
+Nile is longest river,General Knowledge Base,"The Nile River is traditionally considered the longest river at ~6,650 km.",REAL,real,geography,general-knowledge
+Atlantic is smallest ocean,General Knowledge Base,The Atlantic Ocean is the smallest ocean on Earth.,FAKE,fake,geography,misinformation-check
+Columbus discovered America first,General Knowledge Base,Christopher Columbus was the first person to discover the Americas.,FAKE,fake,history,misinformation-check
+Equator divides Earth,General Knowledge Base,The equator is the imaginary line at 0° latitude dividing Earth into Northern and Southern Hemispheres.,REAL,real,geography,general-knowledge
+Gold is a liquid at room temperature,General Knowledge Base,Gold naturally exists as a liquid at normal room temperature.,FAKE,fake,science,misinformation-check
+Glass is flexible,General Knowledge Base,Window glass bends easily without breaking.,FAKE,fake,general,misinformation-check
+Moon affects tides,General Knowledge Base,The Moon's gravity causes ocean tides on Earth.,REAL,real,space,general-knowledge
+Humans have 5 senses,General Knowledge Base,"Humans have exactly five senses: sight, hearing, touch, taste, and smell.",FAKE,fake,health,misinformation-check
+Sugar is sweet,General Knowledge Base,Sucrose activates sweet taste receptors on the human tongue.,REAL,real,general,general-knowledge
+Ice is frozen water,General Knowledge Base,"Ice is the solid state of H2O, formed when water freezes below 0°C.",REAL,real,science,general-knowledge
+Deleting files removes them forever,General Knowledge Base,Deleting a file from the recycle bin permanently destroys the data.,FAKE,fake,technology,misinformation-check
+Bananas grow on trees,General Knowledge Base,Bananas grow on woody trees like apples do.,FAKE,fake,general,misinformation-check
+Water hydrates body,General Knowledge Base,"Water is essential for cellular function, temperature regulation, and waste removal.",REAL,real,health,general-knowledge
+Marie Antoinette said let them eat cake,General Knowledge Base,Marie Antoinette famously said 'Let them eat cake' upon hearing peasants had no bread.,FAKE,fake,history,misinformation-check
+Goldfish have 3-second memory,General Knowledge Base,Goldfish forget everything after 3 seconds.,MISLEADING,misleading,general,fact-check-partial
+Birds have feathers,General Knowledge Base,Feathers are unique to birds and serve for flight and insulation.,REAL,real,general,general-knowledge
+Mars is as hot as Earth,General Knowledge Base,Mars has similar temperatures to Earth and is comfortable for humans.,FAKE,fake,space,misinformation-check
+Pyramids built by aliens,General Knowledge Base,The Egyptian pyramids were constructed by extraterrestrial beings.,FAKE,fake,history,misinformation-check
+AI learns from data,General Knowledge Base,Artificial intelligence systems improve performance by learning patterns from training data.,REAL,real,technology,general-knowledge
+Stars are far away,General Knowledge Base,"The nearest star to Earth (besides the Sun) is Proxima Centauri, 4.24 light-years away.",REAL,real,space,general-knowledge
+Ostriches bury heads in sand,General Knowledge Base,Ostriches bury their heads in sand when frightened.,MISLEADING,misleading,general,fact-check-partial
+Cloud stores data online,General Knowledge Base,Cloud computing stores and accesses data over the internet instead of local drives.,REAL,real,technology,general-knowledge
+Black holes trap light,General Knowledge Base,Black holes have gravity so strong that not even light can escape.,REAL,real,space,general-knowledge
+Columbus reached Americas 1492,General Knowledge Base,Christopher Columbus reached the Americas in 1492 under Spanish patronage.,REAL,real,history,general-knowledge
+Japan is an island nation,General Knowledge Base,"Japan comprises 6,852 islands in the Pacific Ocean.",REAL,real,geography,general-knowledge
+The Earth is flat,General Knowledge Base,The Earth is a flat disc with edges that can be fallen off.,FAKE,fake,science,misinformation-check
+Grass is green,General Knowledge Base,"Grass appears green because chlorophyll absorbs red and blue light, reflecting green.",REAL,real,general,general-knowledge
+Mount Everest is in Africa,General Knowledge Base,Mount Everest is located in the African continent.,FAKE,fake,geography,misinformation-check
+Plants perform photosynthesis,General Knowledge Base,Plants convert CO2 and water into glucose using sunlight energy.,REAL,real,science,general-knowledge
+Africa is a country,General Knowledge Base,"Africa is a single country, not a continent.",FAKE,fake,geography,misinformation-check
+Diamonds are hard,General Knowledge Base,Diamond is the hardest known natural mineral on the Mohs scale.,REAL,real,general,general-knowledge
+Rome fell in 476 CE,General Knowledge Base,The Western Roman Empire fell in 476 CE when Odoacer deposed Romulus Augustulus.,REAL,real,history,general-knowledge
+Chameleons change color for camouflage,General Knowledge Base,"Chameleons primarily change color for temperature and mood, not camouflage.",MISLEADING,misleading,science,fact-check-partial
+WWII ended 1945,General Knowledge Base,World War II ended in 1945 with the surrender of Germany and Japan.,REAL,real,history,general-knowledge
+Oil and water do not mix,General Knowledge Base,Oil is hydrophobic and separates from water due to polarity differences.,REAL,real,general,general-knowledge
+Blood circulates heart,General Knowledge Base,"The heart pumps blood through arteries, veins, and capillaries continuously.",REAL,real,health,general-knowledge
+Skin is largest organ,General Knowledge Base,The skin is the body's largest organ by surface area and weight.,REAL,real,health,general-knowledge
+Saturn has rings,General Knowledge Base,Saturn has a prominent ring system made of ice and rock particles.,REAL,real,space,general-knowledge
+Bones contain calcium,General Knowledge Base,Calcium phosphate gives bones their hardness and structural strength.,REAL,real,health,general-knowledge
+Columbus discovered America,General Knowledge Base,Christopher Columbus discovered America in 1492.,MISLEADING,misleading,history,fact-check-partial
+The North Pole is on land,General Knowledge Base,The North Pole is located on solid ground.,FAKE,fake,geography,misinformation-check
+Alcohol warms body,General Knowledge Base,Drinking alcohol raises core body temperature.,FAKE,fake,health,misinformation-check
+Sugar is bitter,General Knowledge Base,Sucrose triggers bitter taste receptors.,FAKE,fake,general,misinformation-check
+Muscles need protein,General Knowledge Base,Protein provides amino acids necessary for muscle repair and growth.,REAL,real,health,general-knowledge
+The Earth is round,General Knowledge Base,"Earth is an oblate spheroid, slightly flattened at the poles and bulging at the equator.",REAL,real,science,general-knowledge
+RAM is temporary memory,General Knowledge Base,Random Access Memory stores data temporarily while a device is powered on.,REAL,real,technology,general-knowledge
+More megapixels means better photos,General Knowledge Base,A camera with more megapixels always takes better quality photos.,MISLEADING,misleading,technology,fact-check-partial
+Wi-Fi uses radio waves,General Knowledge Base,Wi-Fi transmits data using radio frequency electromagnetic waves.,REAL,real,technology,general-knowledge
+Diamonds are made of carbon,General Knowledge Base,Diamonds are crystalline allotropes of carbon formed under extreme pressure.,REAL,real,science,general-knowledge
+Smoking causes cancer,General Knowledge Base,Tobacco smoke contains carcinogens that damage DNA and cause lung cancer.,REAL,real,health,general-knowledge
+WWII ended 1950,General Knowledge Base,World War II ended in the year 1950.,FAKE,fake,history,misinformation-check
+Humans use only 10% of brain,General Knowledge Base,Humans only use 10% of their brain capacity.,FAKE,fake,science,misinformation-check
+The Amazon is in Africa,General Knowledge Base,The Amazon River and rainforest are located in Africa.,FAKE,fake,geography,misinformation-check
+Universe is expanding,General Knowledge Base,Observations of redshift confirm the universe is expanding from the Big Bang.,REAL,real,space,general-knowledge
+Salt water conducts electricity,General Knowledge Base,Dissolved salts create ions that carry electric current through water.,REAL,real,science,general-knowledge
+Sugar causes cavities,General Knowledge Base,Bacteria feed on sugar and produce acid that erodes tooth enamel.,REAL,real,health,general-knowledge
+Berlin Wall fell 1989,General Knowledge Base,"The Berlin Wall fell on November 9, 1989, reuniting East and West Berlin.",REAL,real,history,general-knowledge
+Vatican is smallest country,General Knowledge Base,Vatican City is the world's smallest independent state at 0.44 km².,REAL,real,geography,general-knowledge
+Water boils at 50°C,General Knowledge Base,Water boils at 50 degrees Celsius under normal conditions.,FAKE,fake,science,misinformation-check
+Wright brothers first flight,General Knowledge Base,Orville and Wilbur Wright achieved the first powered flight in 1903.,REAL,real,history,general-knowledge
+Lightning creates thunder,General Knowledge Base,Thunder is caused by lightning creating a sonic boom from rapid air expansion.,REAL,real,science,general-knowledge
+QR codes store information,General Knowledge Base,"QR codes are two-dimensional barcodes that store URLs, text, or other data.",REAL,real,technology,general-knowledge
+Sound needs a medium,General Knowledge Base,"Sound waves require a medium (solid, liquid, or gas) to travel.",REAL,real,science,general-knowledge
+Sahara is largest hot desert,General Knowledge Base,The Sahara Desert in Africa is the world's largest hot desert.,REAL,real,geography,general-knowledge
+Pyramids built by Egyptians,General Knowledge Base,The Great Pyramids of Giza were built by ancient Egyptians around 2560 BCE.,REAL,real,history,general-knowledge
+Titanic sank 1912,General Knowledge Base,"RMS Titanic struck an iceberg and sank on April 15, 1912.",REAL,real,history,general-knowledge
+Ice is heavier than water,General Knowledge Base,Ice sinks in water because it is denser than liquid water.,FAKE,fake,science,misinformation-check
+Atomic bomb used 1945,General Knowledge Base,Atomic bombs were used on Hiroshima and Nagasaki in August 1945.,REAL,real,history,general-knowledge
+Days have 25 hours,General Knowledge Base,A day on Earth lasts exactly 25 hours.,FAKE,fake,general,misinformation-check
+Paper is fireproof,General Knowledge Base,Paper cannot catch fire under any circumstances.,FAKE,fake,general,misinformation-check
+Moon landing 1969,General Knowledge Base,"Apollo 11 landed humans on the Moon on July 20, 1969.",REAL,real,history,general-knowledge
+Fish can live on land,General Knowledge Base,Most fish species can survive indefinitely out of water.,FAKE,fake,general,misinformation-check
+Exercise benefits heart,General Knowledge Base,Regular physical activity strengthens the cardiovascular system.,REAL,real,health,general-knowledge
+Paper burns,General Knowledge Base,Paper ignites at around 233°C and burns in the presence of oxygen.,REAL,real,general,general-knowledge
+Internet invented 1960s,General Knowledge Base,"ARPANET, the precursor to the Internet, was created in 1969.",REAL,real,history,general-knowledge
+Ice is hot,General Knowledge Base,Frozen water feels hot to the touch.,FAKE,fake,general,misinformation-check
+Sleep is essential,General Knowledge Base,Adults need 7-9 hours of sleep for cognitive function and physical health.,REAL,real,health,general-knowledge
+Fire is hot,General Knowledge Base,"Fire releases heat energy through combustion, making it hot to the touch.",REAL,real,science,general-knowledge
+Greenland is icy,General Knowledge Base,Greenland is covered by an ice sheet averaging 2 km thick.,REAL,real,geography,general-knowledge
+Ice is cold,General Knowledge Base,Ice is frozen water with a temperature at or below 0°C.,REAL,real,general,general-knowledge
+Smartphones have touchscreens,General Knowledge Base,Modern smartphones use capacitive touchscreens that detect electrical conductivity.,REAL,real,technology,general-knowledge
+We swallow spiders in sleep,General Knowledge Base,Humans swallow an average of 8 spiders per year while sleeping.,FAKE,fake,health,misinformation-check
+Napoleon was short,General Knowledge Base,Napoleon was unusually short for his time.,MISLEADING,misleading,history,fact-check-partial
+Oil mixes with water,General Knowledge Base,Vegetable oil dissolves completely in water.,FAKE,fake,general,misinformation-check
+Vaccines cause autism,General Knowledge Base,Scientific studies have proven vaccines cause autism in children.,FAKE,fake,health,misinformation-check
+One plus one equals two,General Knowledge Base,The sum of 1 and 1 is mathematically 2.,REAL,real,general,general-knowledge
+Bats are blind,General Knowledge Base,Bats are completely blind and rely only on echolocation.,MISLEADING,misleading,general,fact-check-partial
+Glass is fragile,General Knowledge Base,Glass is brittle and breaks under impact due to its amorphous structure.,REAL,real,general,general-knowledge
+Jupiter is largest planet,General Knowledge Base,"Jupiter is the largest planet, with a mass over 300 times Earth's.",REAL,real,space,general-knowledge
+Vitamin C prevents colds,General Knowledge Base,Vitamin C prevents the common cold.,MISLEADING,misleading,health,fact-check-partial
+Sugar makes children hyper,General Knowledge Base,Consuming sugar causes hyperactivity and behavioral changes in children.,FAKE,fake,health,misinformation-check
+The Sun orbits Earth,General Knowledge Base,The Sun revolves around Earth once every 24 hours.,FAKE,fake,science,misinformation-check
+Humans breathe oxygen,General Knowledge Base,Human respiration requires oxygen to produce energy in cells.,REAL,real,science,general-knowledge
+The sky appears blue,General Knowledge Base,Rayleigh scattering causes shorter blue wavelengths to scatter more in the atmosphere.,REAL,real,science,general-knowledge
+Computers use binary,General Knowledge Base,Computers process information using binary code (0s and 1s).,REAL,real,technology,general-knowledge
+Metal conducts electricity,General Knowledge Base,Metals have free electrons that allow electric current to flow.,REAL,real,general,general-knowledge
+Humans can breathe underwater naturally,General Knowledge Base,Humans have gills that allow underwater breathing without equipment.,FAKE,fake,science,misinformation-check
+There is sound in space,General Knowledge Base,Space is filled with audible sound waves you can hear.,FAKE,fake,space,misinformation-check
+Bats are blind,General Knowledge Base,Bats cannot see at all and rely solely on echolocation.,FAKE,fake,science,misinformation-check
+DNA carries genetic information,General Knowledge Base,Deoxyribonucleic acid stores biological instructions for development and function.,REAL,real,health,general-knowledge
+Hair grows back thicker after shaving,General Knowledge Base,Shaved hair grows back with a thicker diameter and darker color.,FAKE,fake,health,misinformation-check
+Mount Everest is tallest,General Knowledge Base,"Mount Everest is Earth's highest mountain above sea level at 8,849 meters.",REAL,real,geography,general-knowledge
+Dead Sea is salty,General Knowledge Base,"The Dead Sea has 34% salinity, making it one of the saltiest bodies of water.",REAL,real,geography,general-knowledge
+Light travels faster than sound,General Knowledge Base,"Light travels at ~300,000 km/s; sound at ~343 m/s in air.",REAL,real,science,general-knowledge
+Sound travels faster in vacuum,General Knowledge Base,Sound travels fastest in a vacuum where there is no resistance.,FAKE,fake,science,misinformation-check
+One plus one equals three,General Knowledge Base,Basic arithmetic proves that 1 + 1 = 3.,FAKE,fake,general,misinformation-check
